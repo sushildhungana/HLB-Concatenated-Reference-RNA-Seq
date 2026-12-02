@@ -66,10 +66,10 @@ Reference sequences:
 | CP010804.2 | CLas strain A4 (ortholog crosswalk) |
 | GCF_000006965.1 | Additional reference |
 
-## Supplementary tables
+### Supplementary tables
 
 Supplementary Tables S1 to S25 referenced in the thesis are provided
-under `supplementary/` as a single Excel workbook.
+under `supplementary/`, named to match their numbering in the text.
 
 ## Repository layout
 
