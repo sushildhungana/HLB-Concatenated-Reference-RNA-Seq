@@ -68,7 +68,8 @@ Reference sequences:
 
 ## Supplementary tables
 
-Supplementary tables referenced in the thesis are provided here as CSV files under `supplementary/`, named to match their numbering in the text (for example `Table_S17_*.csv`). CSV is used rather than spreadsheet format so that the tables can be previewed directly in the browser.
+Supplementary Tables S1 to S25 referenced in the thesis are provided
+under `supplementary/` as a single Excel workbook.
 
 ## Repository layout
 
